@@ -150,11 +150,6 @@ Databricks Setup:
 		
 -- successfully completed the --> end to end databricks project on GCP
 
---> doubts : 
-	SHAIK SAIDHUL (linkedIn)
-	7305101711 (Whatsapp)
-
---> project --> resume --> apply --> interviews ---> 
 
 challenges:
 1. cluster creation in databricks was facing low resource availability in gcp, used minimal spec cluster which hampers the job execution times
